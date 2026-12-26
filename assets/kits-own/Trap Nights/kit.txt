@@ -1,0 +1,12 @@
+# PSP-Live kit: file|channel name|root key (0 = none). Load kit fills the rack with the first 8.
+01 Kick.wav|Kick|0
+02 Clap.wav|Clap|0
+03 Hat.wav|Hat|0
+04 Snare.wav|Snare|0
+05 808 Long.wav|808 Long|60
+06 808 Short.wav|808 Short|60
+07 Open Hat.wav|Open Hat|0
+08 Rim.wav|Rim|0
+09 Perc.wav|Perc|0
+10 Crash.wav|Crash|0
+11 Riser.wav|Riser|0
